@@ -1,0 +1,19 @@
+//! Библиотечная часть `fw`: модули доступны интеграционным тестам.
+pub mod browser;
+pub mod config;
+pub mod db;
+pub mod dedupe;
+pub mod error;
+pub mod extract;
+pub mod fetch;
+pub mod gateway;
+pub mod ids;
+pub mod journal;
+pub mod notify;
+pub mod pool;
+pub mod probe;
+pub mod report;
+pub mod sources;
+pub mod supervisor;
+pub mod time;
+pub mod web;

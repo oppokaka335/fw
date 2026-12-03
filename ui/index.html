@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>fw — панель</title>
+<link rel="stylesheet" href="/ui/style.css">
+</head>
+<body>
+<header>
+  <h1>fw · хантер ключей</h1>
+  <div class="statusbar">
+    <span class="mode" id="mode">STOPPED</span>
+    <span class="counter">живых: <b id="c-alive">0</b></span>
+    <span class="counter">rich: <b id="c-rich">0</b></span>
+    <span class="counter">free: <b id="c-free">0</b></span>
+    <span class="counter">empty: <b id="c-empty">0</b></span>
+    <span class="counter">ГБ за сутки: <b id="c-gb">0</b></span>
+    <span class="counter">капчи за час: <b id="c-captcha">0</b></span>
+  </div>
+  <div class="controls">
+    <button id="btn-start">ПУСК</button>
+    <button id="btn-cycle">ПРОГОН СЕЙЧАС</button>
+    <button id="btn-report">ОТЧЁТ</button>
+    <button id="btn-stop" disabled>СТОП</button>
+  </div>
+</header>
+
+<nav>
+  <button class="tab active" data-tab="sources">Источники</button>
+  <button class="tab" data-tab="keys">Ключи</button>
+  <button class="tab" data-tab="dorks">Дорки</button>
+  <button class="tab" data-tab="log">Лог</button>
+  <button class="tab" data-tab="settings">Настройки</button>
+</nav>
+
+<main>
+  <section id="tab-sources" class="tabpage active">
+    <table class="grid"><thead><tr>
+      <th>источник</th><th>состояние</th><th>найдено</th><th>валидных</th><th>капчи</th><th>пауза</th><th>вкл/выкл</th>
+    </tr></thead><tbody id="sources-tbody"><tr><td colspan="7" class="empty">загрузка…</td></tr></tbody></table>
+  </section>
+
+  <section id="tab-keys" class="tabpage">
+    <h2>Кандидаты (не проверены)</h2>
+    <table class="grid"><thead><tr>
+      <th>провайдер</th><th>маска</th><th>источник</th><th>найдено</th>
+    </tr></thead><tbody id="cand-tbody"><tr><td colspan="4" class="empty">загрузка…</td></tr></tbody></table>
+
+    <h2 style="margin-top:18px">Ключи</h2>
+    <table class="grid"><thead><tr>
+      <th>провайдер</th><th>маска</th><th>тир</th><th>статус</th><th>источник</th><th>найдено</th><th>причина отказа / ошибка</th>
+    </tr></thead><tbody id="keys-tbody"><tr><td colspan="7" class="empty">загрузка…</td></tr></tbody></table>
+  </section>
+
+  <section id="tab-dorks" class="tabpage">
+    <p class="empty">Редактор дорков появится на шаге A2.</p>
+  </section>
+
+  <section id="tab-log" class="tabpage">
+    <pre id="log" class="logpane"></pre>
+  </section>
+
+  <section id="tab-settings" class="tabpage">
+    <p class="empty">Настройки (потолки, цели пула) появятся на шаге A6.</p>
+  </section>
+</main>
+
+<footer>fw v0.1 · только 127.0.0.1 · без внешних ресурсов</footer>
+<script src="/ui/app.js"></script>
+</body>
+</html>

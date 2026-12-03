@@ -1,0 +1,6 @@
+[Unit]
+Description=Ежедневная уборка fw
+
+[Service]
+Type=oneshot
+ExecStart=/opt/fw/clean.sh

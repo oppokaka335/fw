@@ -1,0 +1,10 @@
+[Unit]
+Description=Ежедневная уборка fw
+
+[Timer]
+OnBootSec=30min
+OnUnitActiveSec=24h
+Unit=fw-clean@.service
+
+[Install]
+WantedBy=timers.target

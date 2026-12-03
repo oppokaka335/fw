@@ -1,0 +1,86 @@
+[workspace]
+members = ["."]
+resolver = "2"
+
+[package]
+name = "fw"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "fw"
+path = "src/main.rs"
+
+[lib]
+name = "fw"
+doctest = false   # rustdoc.exe не работает в этой установке MSVC toolchain
+
+[[test]]
+name = "extract"
+path = "test/extract.rs"
+
+[[test]]
+name = "classify"
+path = "test/classify.rs"
+
+[[test]]
+name = "pool"
+path = "test/pool.rs"
+
+[[test]]
+name = "gateway"
+path = "test/gateway.rs"
+
+[[test]]
+name = "csdn"
+path = "test/csdn.rs"
+
+[[test]]
+name = "page"
+path = "test/page.rs"
+
+[[test]]
+name = "probe"
+path = "test/probe.rs"
+
+[[test]]
+name = "sources"
+path = "test/sources.rs"
+
+[[test]]
+name = "report"
+path = "test/report.rs"
+
+[[test]]
+name = "grepapp"
+path = "test/grepapp.rs"
+
+[[test]]
+name = "a8"
+path = "test/a8.rs"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+axum = "0.7"
+tower-http = { version = "0.5", features = ["fs", "trace"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rusqlite = { version = "0.31", features = ["bundled"] }
+reqwest = { version = "0.12", default-features = false, features = [
+    "rustls-tls",
+    "gzip",
+    "brotli",
+    "json",
+] }
+dashmap = "6"
+# Уже тянется транзитивно (reqwest/axum); прямой доступ нужен для
+# реализации Stream при сквозном прокидывании SSE-стриминга.
+futures-core = "0.3"
+once_cell = "1"
+regex = "1"
+rand = "0.8"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+dotenvy = "0.15"
+anyhow = "1"
+thiserror = "1"

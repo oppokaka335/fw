@@ -1,0 +1,10 @@
+DEEPSEEK_API_KEY=@@DS1@@
+ключ из инструкции: @@DS2@@
+"api_key":"@@DS3@@"
+Bearer e3a19c587d24fb096cae53d18b70f249.Tx9kQ2mZpR7wLs4E
+хост api.z.ai, ключ 5f2e8a19c4d37b60e9512ca7b84df036.Pq7Wk3nYtR9mXz2JvB рабочий
+DEEPSEEK_API_KEY= @@DS4@@ (после знака равно пробел)
+{"key":"@@DS5@@","model":"deepseek-chat"}
+строка файла настроек: DEEPSEEK_API_KEY=@@DS6@@
+Authorization: Bearer 91de4c78a2f65b3014c87ea59bd20fc6.Hk3Nq8Ws2TvRmXyZ
+токен @@DS7@@ в конце предложения.

@@ -1,0 +1,6 @@
+[Unit]
+Description=fw health check (%i)
+
+[Service]
+Type=oneshot
+ExecStart=/opt/fw/check.sh %i

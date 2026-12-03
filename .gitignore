@@ -1,0 +1,8 @@
+.env
+data/
+target/
+target-sandbox/
+fw_live*.log
+dist/
+deploy/local.env
+fw-deploy.tar.gz

@@ -1,0 +1,29 @@
+{
+  "total_count": 36928,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": ".env",
+      "path": ".env",
+      "sha": "abc123",
+      "url": "https://api.github.com/repos/example/proj/contents/.env?ref=main",
+      "html_url": "https://github.com/example/proj/blob/main/.env",
+      "repository": { "full_name": "example/proj" },
+      "score": 1.0,
+      "text_matches": [
+        {
+          "object_url": "https://api.github.com/repositories/1/contents/.env?ref=main",
+          "fragment": "DEEPSEEK_API_KEY=@@DS1@@"
+        }
+      ]
+    },
+    {
+      "name": "settings.py",
+      "path": "app/settings.py",
+      "sha": "def456",
+      "url": "https://api.github.com/repos/example/proj2/contents/app/settings.py?ref=dev",
+      "repository": { "full_name": "example/proj2" },
+      "score": 0.5
+    }
+  ]
+}

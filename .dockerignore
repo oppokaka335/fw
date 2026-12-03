@@ -1,0 +1,9 @@
+target/
+target-sandbox/
+data/
+.git/
+.env
+test/
+deploy/
+*.md
+!README.md
